@@ -40,7 +40,8 @@
 
 | 파일 | 내용 |
 |---|---|
-| `build.gradle.kts` | `runtimeOnly("com.h2database:h2")` 1줄 추가 |
+| `build.gradle.kts` | `runtimeOnly("com.h2database:h2")` 1줄 추가. Render 빌드 서버에서 Maven Central 429가 나서 Google Maven Central 미러(`maven-central.storage-download.googleapis.com`)를 `mavenCentral()` 앞에 추가 |
+| `settings.gradle.kts` | **신규 설정 블록**. 플러그인 저장소에도 같은 Google 미러를 먼저 두고 `gradlePluginPortal()`로 폴백 |
 | `src/main/resources/application-demo.yml` | **신규**. 데모 프로필 전체 설정(H2 MySQL 모드, `ddl-auto: create`, `defer-datasource-initialization`, `server.port: ${PORT:8080}`, GitHub API 기본값) |
 | `src/main/java/com/example/capstone25_2/demo/DemoDataSeeder.java` | **신규**. `@Profile("demo")` 시드 데이터(계정 3, 프로젝트 2, 업무 8, 간트 4, 메모 4, 산출물 3, 회의록 2, 채팅 4, 알림 4). 기존 서비스·리포지토리만 호출 |
 | `Dockerfile`, `.dockerignore` | **신규**. 멀티스테이지 빌드 + 실행 이미지 |

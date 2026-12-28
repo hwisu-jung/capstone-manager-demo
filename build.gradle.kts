@@ -21,6 +21,8 @@ configurations {
 }
 
 repositories {
+	// Render 빌드 서버에서 Maven Central 429를 피하기 위한 Google 미러 (없으면 mavenCentral로 폴백)
+	maven { url = uri("https://maven-central.storage-download.googleapis.com/maven2/") }
 	mavenCentral()
 }
 
