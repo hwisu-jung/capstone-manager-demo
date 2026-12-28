@@ -1,0 +1,10 @@
+.git
+.gradle
+build
+out
+bin
+.idea
+*.iml
+HELP.md
+DEPLOY.md
+src/test

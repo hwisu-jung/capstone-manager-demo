@@ -101,7 +101,7 @@ public class UserController {
     @GetMapping("/user/find-credentials")
     public String findCredentials(Model model) {
         System.err.println("findCredentialsPage");
-        return "/user/find_credentials";
+        return "user/find_credentials";
     }
 
     // -- 아이디 찾기 처리 --
