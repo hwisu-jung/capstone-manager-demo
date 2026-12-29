@@ -114,7 +114,7 @@
 
         .timestamp {
             font-size: 0.75rem;
-            color: #72767d;
+            color: #949ba4;
         }
 
         .message-text {
@@ -153,7 +153,7 @@
         }
 
         .input-wrapper input::placeholder {
-            color: #72767d;
+            color: #9aa0a6;
         }
 
         .send-btn {
@@ -213,6 +213,8 @@
         var stompClient = null;
         var currentWriter = document.getElementById('writer').value;
         var myProfileImage = document.getElementById('profileImage').value;
+        // 이미 그린 메시지 id (히스토리 로드와 WebSocket 수신이 겹쳐도 중복으로 그리지 않음)
+        var renderedIds = new Set();
 
         function connect() {
             var socket = new SockJS('/ws-chat');
@@ -225,6 +227,26 @@
                     showMessage(JSON.parse(messageOutput.body));
                 });
             });
+        }
+
+        // 페이지에 들어오면 저장된 지난 대화를 먼저 불러온다
+        function loadHistory() {
+            fetch('/api/chat')
+                .then(function (response) {
+                    if (!response.ok) throw new Error('HTTP ' + response.status);
+                    return response.json();
+                })
+                .then(function (messages) {
+                    messages.sort(function (a, b) {
+                        return (a.id || 0) - (b.id || 0);
+                    });
+                    messages.forEach(function (message) {
+                        showMessage(message);
+                    });
+                })
+                .catch(function (error) {
+                    console.error('Error loading chat history:', error);
+                });
         }
 
         function sendMessage() {
@@ -256,6 +278,11 @@
         }
 
         function showMessage(message) {
+            if (message.id != null) {
+                if (renderedIds.has(message.id)) return;
+                renderedIds.add(message.id);
+            }
+
             var messageArea = document.getElementById('messageArea');
 
             var groupDiv = document.createElement('div');
@@ -305,6 +332,7 @@
             messageArea.scrollTop = messageArea.scrollHeight;
         }
 
+        loadHistory();
         connect();
     </script>
 

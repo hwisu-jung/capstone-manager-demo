@@ -48,10 +48,26 @@
             flex: 1;
         }
 
+        .progress-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
         .progress-label {
             font-weight: bold;
-            margin-bottom: 8px;
             display: block;
+        }
+
+        /* 퍼센트 숫자는 바 너비와 상관없이 라벨 줄 오른쪽에 항상 온전히 표시 */
+        .progress-value {
+            font-weight: bold;
+            font-size: 0.9rem;
+            color: #495057;
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
         }
 
         .progress-bg {
@@ -64,12 +80,7 @@
 
         .progress-fill {
             height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 0.85rem;
-            font-weight: bold;
+            border-radius: 12px;
             transition: width 0.6s ease;
         }
 
@@ -263,21 +274,23 @@
 
                 <div class="progress-row">
                     <div class="progress-item">
-                        <span class="progress-label">🕒 시간 경과율</span>
+                        <div class="progress-head">
+                            <span class="progress-label">🕒 시간 경과율</span>
+                            <span class="progress-value" th:text="${progress.timeProgress} + '%'">0%</span>
+                        </div>
                         <div class="progress-bg">
                             <div class="progress-fill fill-time"
-                                 th:style="'width: ' + ${progress.timeProgress} + '%'"
-                                 th:text="${progress.timeProgress} + '%'">0%
-                            </div>
+                                 th:style="'width: ' + ${progress.timeProgress} + '%'"></div>
                         </div>
                     </div>
                     <div class="progress-item">
-                        <span class="progress-label" style="color: #28a745;">✅ 업무 달성률</span>
+                        <div class="progress-head">
+                            <span class="progress-label" style="color: #28a745;">✅ 업무 달성률</span>
+                            <span class="progress-value" style="color: #28a745;" th:text="${progress.actualProgress} + '%'">0%</span>
+                        </div>
                         <div class="progress-bg">
                             <div class="progress-fill fill-work"
-                                 th:style="'width: ' + ${progress.actualProgress} + '%'"
-                                 th:text="${progress.actualProgress} + '%'">0%
-                            </div>
+                                 th:style="'width: ' + ${progress.actualProgress} + '%'"></div>
                         </div>
                     </div>
                 </div>

@@ -32,4 +32,11 @@ public class ChatMessage {
         this.profileImageUrl = profileImageUrl;
         this.createdAt = LocalDateTime.now();
     }
+
+    public ChatMessage(String content, String writer, String profileImageUrl, LocalDateTime createdAt) {
+        this.content = content;
+        this.writer = writer;
+        this.profileImageUrl = profileImageUrl;
+        this.createdAt = createdAt;
+    }
 }

@@ -179,23 +179,31 @@
         header {
             display: flex;
             align-items: center;
+            gap: 24px;
             padding: 20px 40px;
             background-color: #ffffff;
             border-bottom: 1px solid #e0e0e0;
-            position: relative;
             height: 80px;
+            flex-shrink: 0;
         }
 
+        /* 제목은 남는 공간만 차지하고, 길면 말줄임표로 잘린다 (검색창과 겹치지 않음) */
         header .title {
+            flex: 0 1 auto;
+            min-width: 0;
             font-size: 2em;
             font-weight: bold;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
 
         header .search-bar {
+            position: relative;
+            flex: 0 1 440px;
             width: 40%;
-            position: absolute;
-            left: 50%;
-            transform: translateX(-50%);
+            min-width: 180px;
+            margin-left: auto;
         }
 
         header .search-bar input {
@@ -209,7 +217,7 @@
         /* (이슈 해결) id 추가 */
         #searchQuery {
             width: 100%;
-            padding: 12px 20px;
+            padding: 12px 44px 12px 20px;
             border: 1px solid #ccc;
             border-radius: 20px;
             font-size: 1em;
@@ -232,7 +240,8 @@
 
         /* --- 알림 아이콘 및 드롭다운 스타일 --- */
         .notification-container {
-            margin-left: auto;
+            margin-left: 0;
+            flex-shrink: 0;
             position: relative;
             display: flex;
             align-items: center;

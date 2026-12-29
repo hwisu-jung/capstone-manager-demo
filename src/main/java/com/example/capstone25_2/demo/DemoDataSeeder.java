@@ -138,11 +138,14 @@ public class DemoDataSeeder implements ApplicationRunner {
         m2.setContent("일시: 3주차 수요일\n참석: 전체\n진행 현황: 로그인, 프로젝트, 업무 관리 완료. GitHub 커밋 차트는 API 연동 중.\n다음 주까지 WebSocket 채팅과 알림 기능 점검.");
         meetingService.createMeeting(m2);
 
-        // 8. 실시간 채팅 초기 메시지
-        chatRepository.save(new ChatMessage("안녕하세요! 오늘 회의 7시에 할까요?", "김민준", null));
-        chatRepository.save(new ChatMessage("저는 7시 반이 더 좋은데 괜찮을까요?", "이서연", null));
-        chatRepository.save(new ChatMessage("7시 반으로 확정하겠습니다. 회의록에 정리할게요.", "박지훈", null));
-        chatRepository.save(new ChatMessage("메모 캔버스 기능 시연 준비됐어요. 확인 부탁드려요!", "이서연", null));
+        // 8. 실시간 채팅 초기 메시지 (어제 날짜로 시간차를 두어 실제 대화처럼 보이게)
+        LocalDateTime chatTime = LocalDateTime.now().minusDays(1).withHour(10).withMinute(12).withSecond(0).withNano(0);
+        chatRepository.save(new ChatMessage("요구사항 정의서 초안 정리했어요. 기능 목록이랑 팀원 역할 확인 부탁드립니다.", "김민준", null, chatTime));
+        chatRepository.save(new ChatMessage("확인했어요. 화면은 로그인 → 업무 → 메모 → 채팅 순서로 시연하면 되겠네요.", "이서연", null, chatTime.plusMinutes(4)));
+        chatRepository.save(new ChatMessage("API 명세는 회의록에 정리해서 올려 둘게요. ERD 기준으로 맞췄습니다.", "박지훈", null, chatTime.plusMinutes(7)));
+        chatRepository.save(new ChatMessage("채팅도 WebSocket으로 붙였으니 여기서 바로 테스트해 보시죠.", "김민준", null, chatTime.plusMinutes(10)));
+        chatRepository.save(new ChatMessage("채팅 테스트 문제없이 잘 되네요. 메시지도 바로 들어와요!", "이서연", null, chatTime.plusMinutes(12)));
+        chatRepository.save(new ChatMessage("데모 일정은 다음 주 수요일 오후 2시로 잡겠습니다. 발표 자료는 전날까지 맞춰요.", "박지훈", null, chatTime.plusMinutes(15)));
 
         // 9. 알림 (데모 계정 기준 읽지 않은 알림)
         notificationRepository.save(Notification.of(demo,

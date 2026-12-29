@@ -6,16 +6,19 @@
     <style>
         body {
             margin: 0;
-            padding: 0;
+            padding: 32px 20px;
+            min-height: 100vh;
+            box-sizing: border-box;
             font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
             background-color: #f0f2f5;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
         }
 
         .page-container {
+            width: min(1160px, 100%);
+            box-sizing: border-box;
             background-color: #ffffff;
             padding: 40px;
             border-radius: 10px;
@@ -32,22 +35,52 @@
             font-size: 1.8em;
         }
 
+        .table-scroll {
+            width: 100%;
+            overflow-x: auto;
+        }
+
         .project-list-container {
-            width: 600px;
+            width: 100%;
+            min-width: 860px;
+            table-layout: fixed;
             border-collapse: collapse;
             margin-bottom: 30px;
         }
 
         .project-list-container th, .project-list-container td {
             border: 1px solid #ddd;
-            padding: 12px 15px;
+            padding: 14px 16px;
             text-align: left;
+            vertical-align: middle;
+            line-height: 1.5;
         }
 
         .project-list-container th {
             background-color: #f8f9fa;
             font-weight: bold;
             text-align: center;
+            white-space: nowrap;
+        }
+
+        .project-list-container .col-id,
+        .project-list-container .col-date {
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .project-list-container .col-name {
+            color: #007bff;
+            font-weight: bold;
+            word-break: keep-all;
+            overflow-wrap: anywhere;
+        }
+
+        .project-list-container .col-desc,
+        .project-list-container .col-members {
+            color: #444;
+            word-break: keep-all;
+            overflow-wrap: anywhere;
         }
 
         .project-item {
@@ -109,35 +142,44 @@
         <span th:text="${currentUserId}">[ID]</span>의 프로젝트
     </h1>
 
-    <table class="project-list-container">
-        <thead>
-        <tr>
-            <th style="width: 50px;">ID</th>
-            <th>프로젝트명</th>
-            <th>설명</th>
-            <th style="width: 100px;">생성일</th>
-            <th>멤버</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr th:each="project : ${projectList}"
-            class="project-item"
-            th:onclick="|location.href='@{/projects/{id}/main(id=${project.projectId})}'|">
+    <div class="table-scroll">
+        <table class="project-list-container">
+            <colgroup>
+                <col style="width: 60px;">
+                <col style="width: 260px;">
+                <col>
+                <col style="width: 120px;">
+                <col style="width: 140px;">
+            </colgroup>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>프로젝트명</th>
+                <th>설명</th>
+                <th>생성일</th>
+                <th>멤버</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="project : ${projectList}"
+                class="project-item"
+                th:onclick="|location.href='@{/projects/{id}/main(id=${project.projectId})}'|">
 
-            <td th:text="${project.projectId}" style="text-align: center;">1</td>
+                <td class="col-id" th:text="${project.projectId}">1</td>
 
-            <td th:text="${project.projectName}" style="color: #007bff; font-weight: bold;">프로젝트명</td>
+                <td class="col-name" th:text="${project.projectName}">프로젝트명</td>
 
-            <td th:text="${project.description}">설명</td>
-            <td th:text="${#temporals.format(project.createdAt, 'yyyy-MM-dd')}" style="text-align: center;">2025-10-27</td>
-            <td th:text="${project.allMemberIds}">멤버들</td>
-        </tr>
+                <td class="col-desc" th:text="${project.description}">설명</td>
+                <td class="col-date" th:text="${#temporals.format(project.createdAt, 'yyyy-MM-dd')}">2025-10-27</td>
+                <td class="col-members" th:text="${project.allMemberIds}">멤버들</td>
+            </tr>
 
-        <tr th:if="${#lists.isEmpty(projectList)}">
-            <td colspan="5" align="center" style="padding: 30px; color: #888;">소속된 프로젝트가 없습니다.</td>
-        </tr>
-        </tbody>
-    </table>
+            <tr th:if="${#lists.isEmpty(projectList)}">
+                <td colspan="5" align="center" style="padding: 30px; color: #888;">소속된 프로젝트가 없습니다.</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
 
     <div class="button-group">
         <a th:href="@{/project/new}">
