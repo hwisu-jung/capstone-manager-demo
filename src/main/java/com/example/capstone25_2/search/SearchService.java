@@ -58,7 +58,7 @@ public class SearchService {
                     .description(truncate(p.getDescription(), 100))
                     .date(p.getCreatedAt())
                     .metadata("멤버 수: " + p.getMembers().size())
-                    .url("/project/" + p.getProjectId())
+                    .url("/projects/" + p.getProjectId() + "/main")
                     .build());
         }
 
@@ -87,7 +87,7 @@ public class SearchService {
                     .description(truncate(m.getSummary() != null ? m.getSummary() : m.getContent(), 100))
                     .date(m.getCreatedDate() != null ? m.getCreatedDate().atStartOfDay() : null)
                     .metadata("회의 날짜: " + (m.getCreatedDate() != null ? m.getCreatedDate().toString() : "미정"))
-                    .url("/meeting")
+                    .url("/meeting/test")
                     .build());
         }
 
@@ -101,7 +101,7 @@ public class SearchService {
                     .description(t.isCompleted() ? "완료됨" : "진행 중")
                     .date(null) // Task에는 날짜 필드가 없음
                     .metadata("프로젝트 ID: " + t.getProjectId())
-                    .url("/project/" + t.getProjectId())
+                    .url("/tasks?projectId=" + t.getProjectId())
                     .build());
         }
 

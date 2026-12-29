@@ -1,0 +1,1058 @@
+[
+ {
+  "sha": "cb811dd04efe485f279ad69c1bdf6dd2ee191a41",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/cb811dd04efe485f279ad69c1bdf6dd2ee191a41",
+  "commit": {
+   "message": "Add Readme\n\nAdd Readme",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "168733433+mk8048@users.noreply.github.com",
+    "date": "2025-12-15T09:36:49Z"
+   }
+  }
+ },
+ {
+  "sha": "7684f836764b0aa6ccf4183d73e145a0bf9d5c04",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/7684f836764b0aa6ccf4183d73e145a0bf9d5c04",
+  "commit": {
+   "message": "\"Refactor: 프로젝트 메인 화면 정리 (민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-12-02T10:38:33Z"
+   }
+  }
+ },
+ {
+  "sha": "ddda86a240b1a2cfc7659e5e6f7f159bcf87cf53",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/ddda86a240b1a2cfc7659e5e6f7f159bcf87cf53",
+  "commit": {
+   "message": "\"Fix: 알림 읽음 처리 오류 수정(민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-12-02T10:29:39Z"
+   }
+  }
+ },
+ {
+  "sha": "ef4f370c85d626cd2b8144a89425b3da71dc3e6c",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/ef4f370c85d626cd2b8144a89425b3da71dc3e6c",
+  "commit": {
+   "message": "\"Fix: ProjectId와 UserId가 전달되지 않던 오류 수정 (민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-12-02T10:14:58Z"
+   }
+  }
+ },
+ {
+  "sha": "3369d8d60f9de70fa4fd1ba67ad2540ee88a03a8",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/3369d8d60f9de70fa4fd1ba67ad2540ee88a03a8",
+  "commit": {
+   "message": "Feat: sidebar <a>링크가 아닌 탭 전체 클릭 시 이동 (민기)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-29T15:34:35Z"
+   }
+  }
+ },
+ {
+  "sha": "1c75ffa20071a0e94dbd6731ed4e74d066c1f46c",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/1c75ffa20071a0e94dbd6731ed4e74d066c1f46c",
+  "commit": {
+   "message": "Feat: Task 상세 설명 작성 창 추가 (민기)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-29T15:20:31Z"
+   }
+  }
+ },
+ {
+  "sha": "b1e90eca88b16b089add3891d149a96e9fbb6088",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/b1e90eca88b16b089add3891d149a96e9fbb6088",
+  "commit": {
+   "message": "Fix: 프로젝트 리스트, 생성 UI 디테일 수정 (민기)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-29T05:13:54Z"
+   }
+  }
+ },
+ {
+  "sha": "3c1ef28c511e44d2b1dff9a17f98a1081edd1d6a",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/3c1ef28c511e44d2b1dff9a17f98a1081edd1d6a",
+  "commit": {
+   "message": "Merge remote-tracking branch 'origin/dev' into dev",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-27T09:19:36Z"
+   }
+  }
+ },
+ {
+  "sha": "459c7473ea519fa9fa5d266b4f72b0978b6f362f",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/459c7473ea519fa9fa5d266b4f72b0978b6f362f",
+  "commit": {
+   "message": "\"Feat: UI 추가\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-27T09:17:36Z"
+   }
+  }
+ },
+ {
+  "sha": "d72b52185b95d7e965d61525227b5e52a81cbe73",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/d72b52185b95d7e965d61525227b5e52a81cbe73",
+  "commit": {
+   "message": "Fix: 불필요한 주석 제거 (민기)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-27T06:12:19Z"
+   }
+  }
+ },
+ {
+  "sha": "10d802a53ce9341008428f8d85e7c705266e8d52",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/10d802a53ce9341008428f8d85e7c705266e8d52",
+  "commit": {
+   "message": "Feat: 프로젝트 설정 변경, 삭제 기능 추가 (민기)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-27T05:48:57Z"
+   }
+  }
+ },
+ {
+  "sha": "d90fec6a0d6b88b9b843764d5c82321dbc4eeb19",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/d90fec6a0d6b88b9b843764d5c82321dbc4eeb19",
+  "commit": {
+   "message": "Feat: 역할에 따른 권한 기능 추가 (민기)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-27T05:26:03Z"
+   }
+  }
+ },
+ {
+  "sha": "e337d4a4c24debe21c58f53bb251307706f3d6e2",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/e337d4a4c24debe21c58f53bb251307706f3d6e2",
+  "commit": {
+   "message": "\"Feat: 메모, 알림 UI 추가 (민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-25T13:42:23Z"
+   }
+  }
+ },
+ {
+  "sha": "9a04f97086b31ddb676b6416270505dec69f2903",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/9a04f97086b31ddb676b6416270505dec69f2903",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-25T10:50:40Z"
+   }
+  }
+ },
+ {
+  "sha": "3dc2a5a134c090102eb6d399b2a6211681db9cad",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/3dc2a5a134c090102eb6d399b2a6211681db9cad",
+  "commit": {
+   "message": "\"Feat: 메모 생성 알림 기능 (민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-25T10:50:34Z"
+   }
+  }
+ },
+ {
+  "sha": "a498a253beb8d567b362ad8400f98644b95b64f8",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/a498a253beb8d567b362ad8400f98644b95b64f8",
+  "commit": {
+   "message": "Feat: 깃허브 커밋 이동 개선",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-25T10:39:13Z"
+   }
+  }
+ },
+ {
+  "sha": "579c92dfb590e0457698685ad3f37bf31eea0c32",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/579c92dfb590e0457698685ad3f37bf31eea0c32",
+  "commit": {
+   "message": "Feat: 깃허브 커밋 UI 조회기능 삭제",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-25T10:35:16Z"
+   }
+  }
+ },
+ {
+  "sha": "63735f0506440ca0df0b0e61b78112b6119c231b",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/63735f0506440ca0df0b0e61b78112b6119c231b",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-25T09:15:42Z"
+   }
+  }
+ },
+ {
+  "sha": "a139c4316bf105fab2158a56e19a9e410e451d45",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/a139c4316bf105fab2158a56e19a9e410e451d45",
+  "commit": {
+   "message": "\"Feat: 알림 기능 웹소켓 사용 (민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-25T09:15:29Z"
+   }
+  }
+ },
+ {
+  "sha": "a089e685da370a4d1b7815762a49ffa32f573895",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/a089e685da370a4d1b7815762a49ffa32f573895",
+  "commit": {
+   "message": "Fix build error: Add missing argument to inviteMember in ProjectMemberStressTest",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-25T08:03:01Z"
+   }
+  }
+ },
+ {
+  "sha": "29aa4cc924e191489dd28f0ae80ed385fa6cb7a9",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/29aa4cc924e191489dd28f0ae80ed385fa6cb7a9",
+  "commit": {
+   "message": "Fix: SearchService 컴파일 오류 수정 (Project 엔티티 변경 반영)",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-25T04:42:26Z"
+   }
+  }
+ },
+ {
+  "sha": "aa6583e06c1723a5ab4f7518571d98a7e4a2ddf0",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/aa6583e06c1723a5ab4f7518571d98a7e4a2ddf0",
+  "commit": {
+   "message": "Feat: 사이드바 중복 문제 해결 및 레이아웃 구조 개선",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-25T04:39:39Z"
+   }
+  }
+ },
+ {
+  "sha": "27e18a2d16b96a589bb2f4f8af5517dc843beffd",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/27e18a2d16b96a589bb2f4f8af5517dc843beffd",
+  "commit": {
+   "message": "<민기>add : 멤버 역할 기능 추가 (진행중)",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-25T03:59:26Z"
+   }
+  }
+ },
+ {
+  "sha": "7d33d64786a96d450aad7355a209852deee7f0bb",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/7d33d64786a96d450aad7355a209852deee7f0bb",
+  "commit": {
+   "message": "민기(fix): UI 간단 수정",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-25T01:04:07Z"
+   }
+  }
+ },
+ {
+  "sha": "c6aedd30a0b2c9e54e840824442224299e36d2a0",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/c6aedd30a0b2c9e54e840824442224299e36d2a0",
+  "commit": {
+   "message": "Feat: 산출물 페이지 구현 및 사이드바 확장 메뉴 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T14:32:27Z"
+   }
+  }
+ },
+ {
+  "sha": "17ba772b184b26da11be6e011446cd9295eec72e",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/17ba772b184b26da11be6e011446cd9295eec72e",
+  "commit": {
+   "message": "Feat: 양식 제공 페이지 구현 및 복사/다운로드/검색 기능 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T14:17:54Z"
+   }
+  }
+ },
+ {
+  "sha": "0b06ac3edeb52bcaa63e0c593697eb602a913aef",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/0b06ac3edeb52bcaa63e0c593697eb602a913aef",
+  "commit": {
+   "message": "Feat: 회의록 페이지 구현 및 사이드바 네비게이션 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T14:06:53Z"
+   }
+  }
+ },
+ {
+  "sha": "2e88bb77838e70c149e186e551769f1d532e8b59",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/2e88bb77838e70c149e186e551769f1d532e8b59",
+  "commit": {
+   "message": "Feat: 간트 차트 페이지 자동 로드 및 사이드바 네비게이션 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T13:58:34Z"
+   }
+  }
+ },
+ {
+  "sha": "820d2417b4f5d537602c3708bb13b8ff23a4d3b0",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/820d2417b4f5d537602c3708bb13b8ff23a4d3b0",
+  "commit": {
+   "message": "Feat: Discord 스타일 채팅 UI 구현 및 프로필 이미지 지원 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T13:43:55Z"
+   }
+  }
+ },
+ {
+  "sha": "07eff05ddb67ffa0f53e9c9761925d1d618ed9fd",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/07eff05ddb67ffa0f53e9c9761925d1d618ed9fd",
+  "commit": {
+   "message": "<지만>(add): github 커밋 기록 확인 ui 추가",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-24T11:15:05Z"
+   }
+  }
+ },
+ {
+  "sha": "95f73ddc09c2893e91237ecd638c386eaa285a1d",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/95f73ddc09c2893e91237ecd638c386eaa285a1d",
+  "commit": {
+   "message": "<지만>(add): github 커밋 기록 확인 ui 추가",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-24T11:13:29Z"
+   }
+  }
+ },
+ {
+  "sha": "1e876a98b8045e5b5d5f7f2d8e5dcd4b06da0666",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/1e876a98b8045e5b5d5f7f2d8e5dcd4b06da0666",
+  "commit": {
+   "message": "<지만>(add): Sidebar에 github, tasks 추가",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-24T10:56:48Z"
+   }
+  }
+ },
+ {
+  "sha": "7bc6d6671b648a21631a50d57330dfb9f50bc7c0",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/7bc6d6671b648a21631a50d57330dfb9f50bc7c0",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev\n\n# Conflicts:\n#\tbuild.gradle.kts",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-24T09:24:05Z"
+   }
+  }
+ },
+ {
+  "sha": "3530378585bbc621f6ad88b6b0b03a8caa053d3e",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/3530378585bbc621f6ad88b6b0b03a8caa053d3e",
+  "commit": {
+   "message": "<지만>(add): Task 실제 프로젝트와 연동되도록 수정",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-24T09:23:19Z"
+   }
+  }
+ },
+ {
+  "sha": "15508d5977d53848647104bf0065e0264782d742",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/15508d5977d53848647104bf0065e0264782d742",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T09:02:33Z"
+   }
+  }
+ },
+ {
+  "sha": "33168b650a45032c2413263f189e95d7630fbfeb",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/33168b650a45032c2413263f189e95d7630fbfeb",
+  "commit": {
+   "message": "Feat: WebSocket 기반 실시간 채팅 기능 구현 및 테스트 페이지 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-24T09:01:53Z"
+   }
+  }
+ },
+ {
+  "sha": "360d3473d3d0ce01df552ee75745740fd3aa17ab",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/360d3473d3d0ce01df552ee75745740fd3aa17ab",
+  "commit": {
+   "message": "<민기>Fix : 알림 기능 수정",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-24T08:48:57Z"
+   }
+  }
+ },
+ {
+  "sha": "2be1c4c650d316f1d10289d88b027f4873854ca1",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/2be1c4c650d316f1d10289d88b027f4873854ca1",
+  "commit": {
+   "message": "feat:알림 아이콘 추가, 알림 읽음 여부 확인 로직 추가",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-24T05:40:03Z"
+   }
+  }
+ },
+ {
+  "sha": "9da353cf13f6b707490aa38c10167a595006a548",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/9da353cf13f6b707490aa38c10167a595006a548",
+  "commit": {
+   "message": "Feat: 좌측 네비게이션 바 산출물 기능 구현",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-23T08:39:28Z"
+   }
+  }
+ },
+ {
+  "sha": "ed352921ec3e53195c396436383bbc79a2094ec3",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/ed352921ec3e53195c396436383bbc79a2094ec3",
+  "commit": {
+   "message": "\"Feat: 프로젝트 마감 기한 이벤트 발생 (민식)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-19T16:22:23Z"
+   }
+  }
+ },
+ {
+  "sha": "2797b5b1832f2d29ebdc8a2b52ee7aaa400cad69",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/2797b5b1832f2d29ebdc8a2b52ee7aaa400cad69",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-19T13:04:51Z"
+   }
+  }
+ },
+ {
+  "sha": "bb17d9f304e274c9dc6599a9122a76207753f5c9",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/bb17d9f304e274c9dc6599a9122a76207753f5c9",
+  "commit": {
+   "message": "\"Feat: Notification (작업중)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-19T13:04:45Z"
+   }
+  }
+ },
+ {
+  "sha": "ed189243f26de244d8539464a87c4b9120d889a2",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/ed189243f26de244d8539464a87c4b9120d889a2",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-19T05:35:40Z"
+   }
+  }
+ },
+ {
+  "sha": "3b898f808f0c39b8606be0b60272b9ade39e198e",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/3b898f808f0c39b8606be0b60272b9ade39e198e",
+  "commit": {
+   "message": "Feat: 팀원 소통방(Chat) API 구현 완료",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-19T05:35:18Z"
+   }
+  }
+ },
+ {
+  "sha": "aacf1b930e9c485a1c6960d03193c33c71334f86",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/aacf1b930e9c485a1c6960d03193c33c71334f86",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev\n\n# Conflicts:\n#\tsrc/main/java/com/example/capstone25_2/project/ProjectController.java\n#\tsrc/main/java/com/example/capstone25_2/project/ProjectRepository.java",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-18T13:14:04Z"
+   }
+  }
+ },
+ {
+  "sha": "c783c5e48ec88a6db967bcc3359272b94da59093",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/c783c5e48ec88a6db967bcc3359272b94da59093",
+  "commit": {
+   "message": "\"Feat: Notification (작업중)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-18T13:13:50Z"
+   }
+  }
+ },
+ {
+  "sha": "782f1eeb1bf15d849fd18072d3f1e3e70000c6e4",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/782f1eeb1bf15d849fd18072d3f1e3e70000c6e4",
+  "commit": {
+   "message": "민기(Feat): 프로젝트 팀원 초대 기능 구현",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-17T12:55:05Z"
+   }
+  }
+ },
+ {
+  "sha": "d8228f193289d60f34267edce185bb1d605f13c0",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/d8228f193289d60f34267edce185bb1d605f13c0",
+  "commit": {
+   "message": "Feat: 프로젝트 소속 멤버 조회 기능 추가",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-16T14:02:53Z"
+   }
+  }
+ },
+ {
+  "sha": "f3841b4ef61dc3f93f8dd716d075989427e9f3c8",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/f3841b4ef61dc3f93f8dd716d075989427e9f3c8",
+  "commit": {
+   "message": "Feat: 사용자 프로젝트 조회&생성 로직 구현",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-16T12:58:47Z"
+   }
+  }
+ },
+ {
+  "sha": "a6cf8499404a0cc30379ba329fa73d1f259eda65",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/a6cf8499404a0cc30379ba329fa73d1f259eda65",
+  "commit": {
+   "message": "Feat: 프로젝트 관련 기술에 해당하는 github에 있는 우수 프로젝트 추천 기능 추가",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-16T01:57:32Z"
+   }
+  }
+ },
+ {
+  "sha": "edb648ec7b9516b7f171f2d9ec9224313f5572aa",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/edb648ec7b9516b7f171f2d9ec9224313f5572aa",
+  "commit": {
+   "message": "Feat: 프로젝트 진행률 기능 구현",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-16T01:25:22Z"
+   }
+  }
+ },
+ {
+  "sha": "60185e8454b7b586950d44ac5cac98cc1bb65ae8",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/60185e8454b7b586950d44ac5cac98cc1bb65ae8",
+  "commit": {
+   "message": "Feat: 프로젝트 진행률 기능 구현",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-16T01:25:02Z"
+   }
+  }
+ },
+ {
+  "sha": "48a9337c28b309af26514d54e2dde643891c9a10",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/48a9337c28b309af26514d54e2dde643891c9a10",
+  "commit": {
+   "message": "<지만> Feat: GithubService 테스트 코드 작성(예외 처리 확인용)",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-16T00:48:54Z"
+   }
+  }
+ },
+ {
+  "sha": "e46aefaf8c1bde5c7015487557ae73bef69993db",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/e46aefaf8c1bde5c7015487557ae73bef69993db",
+  "commit": {
+   "message": "<지만> Fix: Chart 기본값 오늘 날짜로 개선",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-16T00:33:09Z"
+   }
+  }
+ },
+ {
+  "sha": "bc74866851db6ae1f17a550c9d0fb61f522494a1",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/bc74866851db6ae1f17a550c9d0fb61f522494a1",
+  "commit": {
+   "message": "<지만> Refactor: GithubCommitDTO 개선",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-11-16T00:24:33Z"
+   }
+  }
+ },
+ {
+  "sha": "b321d605a7503d97e150defcc141e097e77fca0c",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/b321d605a7503d97e150defcc141e097e77fca0c",
+  "commit": {
+   "message": "\"Feat: project Put + (style)\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-11T15:26:34Z"
+   }
+  }
+ },
+ {
+  "sha": "33462d52381537d1cb558ade0902a65d62112927",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/33462d52381537d1cb558ade0902a65d62112927",
+  "commit": {
+   "message": "Docs: Postman 테스트를 위한 JSON 예시 주석 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-09T06:12:18Z"
+   }
+  }
+ },
+ {
+  "sha": "54b31f0a2e5e5b9efeefa4c75e268c9b6533d97f",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/54b31f0a2e5e5b9efeefa4c75e268c9b6533d97f",
+  "commit": {
+   "message": "\"Feat: project Post, Get ; 테스트 완\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-08T14:22:21Z"
+   }
+  }
+ },
+ {
+  "sha": "6ff40308c3050cc7787fad0bfe6a544c69b31f0b",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/6ff40308c3050cc7787fad0bfe6a544c69b31f0b",
+  "commit": {
+   "message": "Feat: 양식 제공 기능 구현 완료",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-08T13:57:41Z"
+   }
+  }
+ },
+ {
+  "sha": "27873499210cfcd9d99ef49f099a2bcccfd08cda",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/27873499210cfcd9d99ef49f099a2bcccfd08cda",
+  "commit": {
+   "message": "Feat: 회의록(Meeting) 등록 및 조회(전체, 상세) 기능 구현",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-07T13:46:09Z"
+   }
+  }
+ },
+ {
+  "sha": "053c4a183a737b56ec6d8b26bce166a91eaa155c",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/053c4a183a737b56ec6d8b26bce166a91eaa155c",
+  "commit": {
+   "message": "\"memo update, delete 기능 추가 : 테스트 완\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-06T15:03:01Z"
+   }
+  }
+ },
+ {
+  "sha": "af26d7eb81c82569d4e615e9d93ac4857b4486f7",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/af26d7eb81c82569d4e615e9d93ac4857b4486f7",
+  "commit": {
+   "message": "API 테스트용 HTML 페이지 디자인 개선",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-05T08:43:30Z"
+   }
+  }
+ },
+ {
+  "sha": "fbc0b48330e6e0653d13d8d3202e2d4461f84633",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/fbc0b48330e6e0653d13d8d3202e2d4461f84633",
+  "commit": {
+   "message": "GanttTask: API 테스트용 HTML 페이지 연동 및 8081 포트 변경",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-11-05T05:49:32Z"
+   }
+  }
+ },
+ {
+  "sha": "b1cb1061fd1040b41f97c8f5d51859787d847ce5",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/b1cb1061fd1040b41f97c8f5d51859787d847ce5",
+  "commit": {
+   "message": "\"memo save기능 추가 : 테스트 완\"",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-11-04T14:43:31Z"
+   }
+  }
+ },
+ {
+  "sha": "690d74269f9b7fecc016cb3c4a2813b52b0c3411",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/690d74269f9b7fecc016cb3c4a2813b52b0c3411",
+  "commit": {
+   "message": "<민기>(add) : 프로필 조회 & 수정 반영",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-03T03:08:12Z"
+   }
+  }
+ },
+ {
+  "sha": "abad69af246275b2225d8c3dd2fa760ef242d5f4",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/abad69af246275b2225d8c3dd2fa760ef242d5f4",
+  "commit": {
+   "message": "<민기>(edit) : 메인 페이지 살짝 수정",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-11-03T01:46:49Z"
+   }
+  }
+ },
+ {
+  "sha": "7717bd996113fbc294d4393e69b0c8182ff1eb6d",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/7717bd996113fbc294d4393e69b0c8182ff1eb6d",
+  "commit": {
+   "message": "th layout 의존성 추가, main ui",
+   "author": {
+    "name": "최민식",
+    "email": "guapito231@naver.com",
+    "date": "2025-10-31T15:36:06Z"
+   }
+  }
+ },
+ {
+  "sha": "0749773538edf67cc386ba63cb4248ea80c84a4f",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/0749773538edf67cc386ba63cb4248ea80c84a4f",
+  "commit": {
+   "message": "<지만>(add): Github 커밋 확인 시 network 오류 예외 처리 추가",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-31T03:19:40Z"
+   }
+  }
+ },
+ {
+  "sha": "ecc3198d56179e89192af2483543a0b44d940517",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/ecc3198d56179e89192af2483543a0b44d940517",
+  "commit": {
+   "message": "<지만>(add): Github 커밋 확인 시 network 오류 예외 처리 추가",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-31T03:16:22Z"
+   }
+  }
+ },
+ {
+  "sha": "a3379843d98e48439a95f7fdaf84d865fc0c239d",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/a3379843d98e48439a95f7fdaf84d865fc0c239d",
+  "commit": {
+   "message": "<지만>(fix)-팀원별 커밋 수 기여도 차트 개선(날짜별 확인 가능)",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-28T08:59:53Z"
+   }
+  }
+ },
+ {
+  "sha": "642479aac3b470b601c8b50e3c528c831befd9a7",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/642479aac3b470b601c8b50e3c528c831befd9a7",
+  "commit": {
+   "message": "<지만>(fix)-팀원별 커밋 수 기여도 차트 개선",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-28T07:24:45Z"
+   }
+  }
+ },
+ {
+  "sha": "2146b83d1cf2da0f918e2f9569c0670c98ae4916",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/2146b83d1cf2da0f918e2f9569c0670c98ae4916",
+  "commit": {
+   "message": "<지만>(fix)-팀원별 커밋 수 기여도 차트 개선",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-28T07:22:46Z"
+   }
+  }
+ },
+ {
+  "sha": "6c12213c88deec2d0f607428b593c3d654237f57",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/6c12213c88deec2d0f607428b593c3d654237f57",
+  "commit": {
+   "message": "<지만>(add)-팀원별 커밋 수 기여도 차트",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-28T07:06:31Z"
+   }
+  }
+ },
+ {
+  "sha": "f244c290314f998fd2aa8ec06618ba7912047371",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/f244c290314f998fd2aa8ec06618ba7912047371",
+  "commit": {
+   "message": "<지만>(add)-깃허브 commit 가져오기 기능 구현",
+   "author": {
+    "name": "cjm0423",
+    "email": "cjm042352@naver.com",
+    "date": "2025-10-28T06:20:07Z"
+   }
+  }
+ },
+ {
+  "sha": "82f05cc2b55c739cd5445a3c78681745c77af348",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/82f05cc2b55c739cd5445a3c78681745c77af348",
+  "commit": {
+   "message": "<민기>(add) - 아이디/비밀번호 찾기 구현",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-27T13:41:44Z"
+   }
+  }
+ },
+ {
+  "sha": "44ea8d42e6e6eb430def8e5590a90d322f5de796",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/44ea8d42e6e6eb430def8e5590a90d322f5de796",
+  "commit": {
+   "message": "Merge branch 'dev' of https://github.com/mk8048/Sanhak_CapstoneDesign into dev",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-27T13:39:14Z"
+   }
+  }
+ },
+ {
+  "sha": "4b31ef7185b9e94c7db8c30f3d71e31ebff42a5c",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/4b31ef7185b9e94c7db8c30f3d71e31ebff42a5c",
+  "commit": {
+   "message": "fix: DB 연결 오류 수정, ID 자동 생성 추가, yml ignore 처리",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-10-27T13:38:04Z"
+   }
+  }
+ },
+ {
+  "sha": "ba559175a2496538635923f7ad7f4db1cb0b6db1",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/ba559175a2496538635923f7ad7f4db1cb0b6db1",
+  "commit": {
+   "message": "<민기>(add) - 아이디/비밀번호 찾기 구현",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-27T13:32:28Z"
+   }
+  }
+ },
+ {
+  "sha": "5392faeafb4676635cb9077e3de60478d2934f22",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/5392faeafb4676635cb9077e3de60478d2934f22",
+  "commit": {
+   "message": "fix: DB 연결 오류 수정 및 ID 자동 생성 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-10-27T13:29:53Z"
+   }
+  }
+ },
+ {
+  "sha": "477641b79a57f3388f51eb0d8c575f14ad77d442",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/477641b79a57f3388f51eb0d8c575f14ad77d442",
+  "commit": {
+   "message": "<민기>(add) - 로그인 로직 구현",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-27T12:35:49Z"
+   }
+  }
+ },
+ {
+  "sha": "6ed1d0142ca0cec747adf1b894e7063ee4314bcc",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/6ed1d0142ca0cec747adf1b894e7063ee4314bcc",
+  "commit": {
+   "message": "<민기>(add) - 간트차트 경로 정리",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-27T11:21:23Z"
+   }
+  }
+ },
+ {
+  "sha": "6a2d23135e4b4af8e0f0bf1fc19db8611bebf042",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/6a2d23135e4b4af8e0f0bf1fc19db8611bebf042",
+  "commit": {
+   "message": "<민기>(add) - 회원가입 로직 구현 중",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-27T11:14:43Z"
+   }
+  }
+ },
+ {
+  "sha": "e074c066a947c4e45728cca8e6fe6545c108c47a",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/e074c066a947c4e45728cca8e6fe6545c108c47a",
+  "commit": {
+   "message": "feat: 조회 API에 D-day(남은 일정) 계산 로직 추가",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-10-27T07:11:39Z"
+   }
+  }
+ },
+ {
+  "sha": "e378723b27d2209e9d4a5148fdf1a818fb534c0d",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/e378723b27d2209e9d4a5148fdf1a818fb534c0d",
+  "commit": {
+   "message": "feat: 간트 차트 작업 목록 조회(Read) API 구현",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-10-27T07:05:04Z"
+   }
+  }
+ },
+ {
+  "sha": "f8e274e363e290a39d0cb7881e638ebbecce09d5",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/f8e274e363e290a39d0cb7881e638ebbecce09d5",
+  "commit": {
+   "message": "feat: 간트 차트 작업 등록(Create) API 구현",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-10-27T06:40:48Z"
+   }
+  }
+ },
+ {
+  "sha": "b1da47893bd6a41a527d9d7a4ce0b99c64102201",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/b1da47893bd6a41a527d9d7a4ce0b99c64102201",
+  "commit": {
+   "message": "feat: 간트 차트 CRUD 백엔드 뼈대 생성",
+   "author": {
+    "name": "Brdy8294",
+    "email": "hsoo1203@naver.com",
+    "date": "2025-10-27T06:04:39Z"
+   }
+  }
+ },
+ {
+  "sha": "fc32fcd41f09e86968ce930f843e6aadac3e38c4",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/fc32fcd41f09e86968ce930f843e6aadac3e38c4",
+  "commit": {
+   "message": "<민기>(upload) - html, Controller file were uploaded",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-25T06:52:25Z"
+   }
+  }
+ },
+ {
+  "sha": "7c92b1f9a98d052ed8275026395a9edb4451fbad",
+  "html_url": "https://github.com/mk8048/Sanhak_CapstoneDesign/commit/7c92b1f9a98d052ed8275026395a9edb4451fbad",
+  "commit": {
+   "message": "<민기>(upload) - 프로젝트 업로드",
+   "author": {
+    "name": "Mingi Lee",
+    "email": "mk8048@naver.com",
+    "date": "2025-10-24T11:39:28Z"
+   }
+  }
+ }
+]

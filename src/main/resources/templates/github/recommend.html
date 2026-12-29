@@ -37,6 +37,14 @@
             margin-bottom: 30px;
         }
 
+        .snapshot-note {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 12.5px; color: #6b7280;
+            background: #f8fafc; border: 1px solid #e5e7eb;
+            border-radius: 9999px; padding: 4px 12px;
+            margin: -18px 0 22px 0;
+        }
+
         /* --- 2. 검색 폼 스타일 --- */
         .search-wrapper {
             width: 100%;
@@ -206,6 +214,10 @@
         <div class="header-section">
             <h1 class="header-title">💡 관련 오픈소스 프로젝트 추천</h1>
             <p class="header-desc">진행 중인 프로젝트와 유사한 우수 사례를 참고하여 퀄리티를 높여보세요.</p>
+
+            <div th:if="${usingSnapshot}" class="snapshot-note">
+                ℹ️ GitHub API 호출이 제한되어 데모용 샘플 데이터를 표시합니다.
+            </div>
 
             <form th:action="@{/github/commits/recommend}" method="get" class="search-wrapper">
                 <input type="text" name="keyword" class="search-input"

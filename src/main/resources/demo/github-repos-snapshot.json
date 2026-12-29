@@ -1,0 +1,98 @@
+[
+ {
+  "name": "spring-boot",
+  "full_name": "spring-projects/spring-boot",
+  "html_url": "https://github.com/spring-projects/spring-boot",
+  "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+  "stargazers_count": 82160,
+  "language": "Java"
+ },
+ {
+  "name": "spring-petclinic",
+  "full_name": "spring-projects/spring-petclinic",
+  "html_url": "https://github.com/spring-projects/spring-petclinic",
+  "description": "A sample Spring-based application",
+  "stargazers_count": 9820,
+  "language": "Java"
+ },
+ {
+  "name": "plane",
+  "full_name": "makeplane/plane",
+  "html_url": "https://github.com/makeplane/plane",
+  "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
+  "stargazers_count": 64775,
+  "language": "TypeScript"
+ },
+ {
+  "name": "thymeleaf",
+  "full_name": "thymeleaf/thymeleaf",
+  "html_url": "https://github.com/thymeleaf/thymeleaf",
+  "description": "Modern server-side Java template engine for web and standalone environments. Natural templates: HTML that still displays correctly in browsers and works as static prototypes. Processes HTML, XML, JavaScript, CSS and text, with Spring and Spring Security integration and extensible dialects.",
+  "stargazers_count": 2992,
+  "language": "Java"
+ },
+ {
+  "name": "dubbo-spring-boot-project",
+  "full_name": "apache/dubbo-spring-boot-project",
+  "html_url": "https://github.com/apache/dubbo-spring-boot-project",
+  "description": "Spring Boot Project for Apache Dubbo",
+  "stargazers_count": 5366,
+  "language": "Java"
+ },
+ {
+  "name": "spring-boot-vuejs",
+  "full_name": "jonashackt/spring-boot-vuejs",
+  "html_url": "https://github.com/jonashackt/spring-boot-vuejs",
+  "description": "Example project showing how to build a Spring Boot App providing a GUI with Vue.js",
+  "stargazers_count": 2115,
+  "language": "Java"
+ },
+ {
+  "name": "spring-boot-3-jwt-security",
+  "full_name": "ali-bouali/spring-boot-3-jwt-security",
+  "html_url": "https://github.com/ali-bouali/spring-boot-3-jwt-security",
+  "description": "Sample project on how to implement JWT security based using Spring boot 3 and Spring security 6",
+  "stargazers_count": 2032,
+  "language": "Java"
+ },
+ {
+  "name": "spring-boot-tutorial",
+  "full_name": "RameshMF/spring-boot-tutorial",
+  "html_url": "https://github.com/RameshMF/spring-boot-tutorial",
+  "description": "100+ Spring Boot Articles, Tutorials, Video tutorials,  Projects, Guides, Source code examples etc",
+  "stargazers_count": 2023,
+  "language": "Java"
+ },
+ {
+  "name": "E-commerce-project-springBoot",
+  "full_name": "jaygajera17/E-commerce-project-springBoot",
+  "html_url": "https://github.com/jaygajera17/E-commerce-project-springBoot",
+  "description": "This project serves as an easy-to-understand setup for beginners , providing a base foundation in Spring Boot , MVC & hibernate.",
+  "stargazers_count": 1119,
+  "language": "Java"
+ },
+ {
+  "name": "Springy-Store-Microservices",
+  "full_name": "mohamed-taman/Springy-Store-Microservices",
+  "html_url": "https://github.com/mohamed-taman/Springy-Store-Microservices",
+  "description": "Springy Store is a conceptual simple μServices-based project using the latest cutting-edge technologies, to demonstrate how the Store services are created to be a cloud-native and 12-factor app agnostic. Those μServices are developed based on Spring Boot & Cloud framework that implements cloud-native intuitive, design patterns, and best practices.",
+  "stargazers_count": 636,
+  "language": "Java"
+ },
+ {
+  "name": "spring-boot-kotlin-demo",
+  "full_name": "sdeleuze/spring-boot-kotlin-demo",
+  "html_url": "https://github.com/sdeleuze/spring-boot-kotlin-demo",
+  "description": "Spring Boot Kotlin project with a REST Webservice and Spring Data",
+  "stargazers_count": 638,
+  "language": "Kotlin"
+ },
+ {
+  "name": "cloud-native-spring-in-action",
+  "full_name": "ThomasVitale/cloud-native-spring-in-action",
+  "html_url": "https://github.com/ThomasVitale/cloud-native-spring-in-action",
+  "description": "🍃 Code samples and projects from the book \"Cloud Native Spring in Action - With Spring Boot and Kubernetes\" (Manning) ",
+  "stargazers_count": 577,
+  "language": "Java"
+ }
+]

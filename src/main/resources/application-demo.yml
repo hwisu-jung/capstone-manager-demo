@@ -43,6 +43,8 @@ github:
   default-repo: ${GITHUB_DEFAULT_REPO:Sanhak_CapstoneDesign}
   default-branch: ${GITHUB_DEFAULT_BRANCH:dev}
   token: ${GITHUB_TOKEN:}
+  # GitHub API 호출이 실패(레이트 리밋 403, 네트워크 오류 등)하면 내장 데모 스냅샷으로 폴백
+  fallback-enabled: ${GITHUB_FALLBACK_ENABLED:true}
 
 logging:
   level:

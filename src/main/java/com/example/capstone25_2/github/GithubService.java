@@ -3,14 +3,17 @@ package com.example.capstone25_2.github;
 import com.example.capstone25_2.github.dto.GithubCommitDTO;
 import com.example.capstone25_2.github.dto.GithubRepoDTO;
 import com.example.capstone25_2.github.dto.GithubSearchResponse;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.core.io.ClassPathResource;
 import org.springframework.http.*;
 import org.springframework.stereotype.Service;
 import org.springframework.util.LinkedMultiValueMap;
 import org.springframework.web.client.*;
 import org.springframework.web.util.UriComponentsBuilder;
 
+import java.io.InputStream;
 import java.net.URI;
 import java.net.UnknownHostException;
 import java.time.OffsetDateTime;
@@ -20,11 +23,23 @@ import java.util.*;
 @Service
 public class GithubService {
 
+    private static final ObjectMapper SNAPSHOT_MAPPER = new ObjectMapper().findAndRegisterModules();
+
     private final RestTemplate rt;
     private final String baseUrl;
     private final String defaultOwner;
     private final String defaultRepo;
     private final String defaultBranch;
+
+    // 데모 프로필에서 GitHub API(레이트 리밋 403·네트워크 오류 등) 호출이 실패하면 내장 스냅샷으로 대체한다.
+    @Value("${github.fallback-enabled:false}")
+    private boolean fallbackEnabled;
+
+    private volatile List<GithubCommitDTO> snapshotCommitsCache;
+    private volatile List<GithubRepoDTO> snapshotReposCache;
+
+    public record CommitFetchResult(List<GithubCommitDTO> commits, boolean fromSnapshot) {}
+    public record RepoSearchResult(List<GithubRepoDTO> repos, boolean fromSnapshot) {}
 
     public GithubService(
             RestTemplate githubRestTemplate,
@@ -41,6 +56,41 @@ public class GithubService {
     }
 
     public List<GithubCommitDTO> getCommits(
+            String owner, String repo, String branch,
+            OffsetDateTime since, OffsetDateTime until,
+            Integer perPage, Integer page
+    ) {
+        return getCommitsResult(owner, repo, branch, since, until, perPage, page).commits();
+    }
+
+    /**
+     * GitHub 커밋을 조회하고, 실패 시(데모 프로필) 내장 스냅샷으로 폴백한다.
+     * fromSnapshot 이 true 면 화면에 "샘플 데이터" 안내 배지를 표시한다.
+     */
+    public CommitFetchResult getCommitsResult(
+            String owner, String repo, String branch,
+            OffsetDateTime since, OffsetDateTime until,
+            Integer perPage, Integer page
+    ) {
+        try {
+            return new CommitFetchResult(
+                    fetchCommitsFromGithub(owner, repo, branch, since, until, perPage, page), false);
+        } catch (GithubApiException e) {
+            if (!fallbackEnabled) {
+                throw e;
+            }
+            log.warn("GitHub 커밋 호출 실패({}): {} → 데모 스냅샷 데이터로 대체합니다.", e.getReason(), e.getMessage());
+            return new CommitFetchResult(getSnapshotCommits(since, until, perPage, page), true);
+        } catch (RuntimeException e) {
+            if (!fallbackEnabled) {
+                throw e;
+            }
+            log.warn("GitHub 커밋 호출 중 예기치 않은 오류: {} → 데모 스냅샷 데이터로 대체합니다.", e.getMessage());
+            return new CommitFetchResult(getSnapshotCommits(since, until, perPage, page), true);
+        }
+    }
+
+    private List<GithubCommitDTO> fetchCommitsFromGithub(
             String owner, String repo, String branch,
             OffsetDateTime since, OffsetDateTime until,
             Integer perPage, Integer page
@@ -203,8 +253,13 @@ public class GithubService {
 
     // 오픈소스 프로젝트 검색 및 추천 기능
     public List<GithubRepoDTO> searchOpenSourceProjects(String keyword) {
+        return searchOpenSourceProjectsWithResult(keyword).repos();
+    }
+
+    /** GitHub 검색 실패 시(데모 프로필) 내장 추천 스냅샷으로 폴백한다. */
+    public RepoSearchResult searchOpenSourceProjectsWithResult(String keyword) {
         if (keyword == null || keyword.isBlank()) {
-            return List.of();
+            return new RepoSearchResult(List.of(), false);
         }
 
         // 검색 API URL 빌드
@@ -217,13 +272,101 @@ public class GithubService {
                 .queryParam("per_page", 20); // 상위 10개만 추천
 
         try {
-            GithubSearchResponse body = rt.getForObject(ub.toUriString(), GithubSearchResponse.class);
+            // toUriString()을 그대로 넘기면 RestTemplate이 %20을 다시 인코딩(%2520)하므로 URI 객체로 직접 호출한다.
+            URI uri = ub.build().encode(java.nio.charset.StandardCharsets.UTF_8).toUri();
+            GithubSearchResponse body = rt.getForObject(uri, GithubSearchResponse.class);
 
-            return body != null && body.items() != null ? body.items() : List.of();
+            return new RepoSearchResult(body != null && body.items() != null ? body.items() : List.of(), false);
 
         } catch (Exception e) {
+            if (fallbackEnabled) {
+                log.warn("오픈소스 검색 실패: {} → 데모 추천 스냅샷으로 대체합니다.", e.getMessage());
+                return new RepoSearchResult(getSnapshotRepos(keyword), true);
+            }
             log.error("오픈소스 검색 실패: {}", e.getMessage());
-            return List.of(); // 에러나면 빈 리스트 반환 (시스템 멈춤 방지)
+            return new RepoSearchResult(List.of(), false); // 에러나면 빈 리스트 반환 (시스템 멈춤 방지)
+        }
+    }
+
+    // ---------- 데모 스냅샷 폴백 ----------
+
+    private List<GithubCommitDTO> getSnapshotCommits(
+            OffsetDateTime since, OffsetDateTime until, Integer perPage, Integer page) {
+        List<GithubCommitDTO> all = loadSnapshotCommits();
+        int size = (perPage == null || perPage < 1) ? 20 : perPage;
+        int pageNo = (page == null || page < 1) ? 1 : page;
+
+        return all.stream()
+                .filter(c -> since == null || (c.getDate() != null && !c.getDate().isBefore(since)))
+                .filter(c -> until == null || (c.getDate() != null && c.getDate().isBefore(until)))
+                .sorted(Comparator.comparing(GithubCommitDTO::getDate,
+                        Comparator.nullsLast(Comparator.reverseOrder())))
+                .skip((long) (pageNo - 1) * size)
+                .limit(size)
+                .toList();
+    }
+
+    private List<GithubCommitDTO> loadSnapshotCommits() {
+        List<GithubCommitDTO> cached = snapshotCommitsCache;
+        if (cached != null) {
+            return cached;
+        }
+        synchronized (this) {
+            if (snapshotCommitsCache != null) {
+                return snapshotCommitsCache;
+            }
+            try (InputStream in = new ClassPathResource("demo/github-commits-snapshot.json").getInputStream()) {
+                GithubCommitDTO[] arr = SNAPSHOT_MAPPER.readValue(in, GithubCommitDTO[].class);
+                snapshotCommitsCache = arr == null ? List.of() : Arrays.asList(arr);
+            } catch (Exception e) {
+                log.error("데모 GitHub 커밋 스냅샷을 읽지 못했습니다: {}", e.getMessage());
+                snapshotCommitsCache = List.of();
+            }
+            return snapshotCommitsCache;
+        }
+    }
+
+    private List<GithubRepoDTO> getSnapshotRepos(String keyword) {
+        List<GithubRepoDTO> all = loadSnapshotRepos();
+        if (keyword == null || keyword.isBlank()) {
+            return all;
+        }
+        String[] tokens = keyword.toLowerCase().split("\\s+");
+        List<GithubRepoDTO> matched = all.stream()
+                .filter(r -> {
+                    String hay = ((r.name() == null ? "" : r.name()) + " "
+                            + (r.full_name() == null ? "" : r.full_name()) + " "
+                            + (r.description() == null ? "" : r.description()) + " "
+                            + (r.language() == null ? "" : r.language())).toLowerCase();
+                    for (String t : tokens) {
+                        if (!t.isBlank() && hay.contains(t)) {
+                            return true;
+                        }
+                    }
+                    return false;
+                })
+                .toList();
+        // 데모에서는 검색어와 맞는 샘플이 없어도 빈 화면 대신 추천 목록을 보여 준다.
+        return matched.isEmpty() ? all : matched;
+    }
+
+    private List<GithubRepoDTO> loadSnapshotRepos() {
+        List<GithubRepoDTO> cached = snapshotReposCache;
+        if (cached != null) {
+            return cached;
+        }
+        synchronized (this) {
+            if (snapshotReposCache != null) {
+                return snapshotReposCache;
+            }
+            try (InputStream in = new ClassPathResource("demo/github-repos-snapshot.json").getInputStream()) {
+                GithubRepoDTO[] arr = SNAPSHOT_MAPPER.readValue(in, GithubRepoDTO[].class);
+                snapshotReposCache = arr == null ? List.of() : Arrays.asList(arr);
+            } catch (Exception e) {
+                log.error("데모 GitHub 추천 스냅샷을 읽지 못했습니다: {}", e.getMessage());
+                snapshotReposCache = List.of();
+            }
+            return snapshotReposCache;
         }
     }
 }

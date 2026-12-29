@@ -229,6 +229,12 @@
             top: 50%;
             transform: translateY(-50%);
             color: #888;
+            background: transparent;
+            border: none;
+            padding: 0;
+            font-size: 1rem;
+            line-height: 1;
+            cursor: pointer;
         }
 
         /* --- 실제 페이지 콘텐츠가 들어갈 영역 --- */
@@ -342,10 +348,10 @@
         <div class="main-content">
             <header>
                 <div class="title" th:text="${pageTitle ?: '캡스톤디자인 I'}">캡스톤디자인 I</div>
-                <div class="search-bar">
-                    <input type="text" name="query" id="searchQuery" placeholder="검색">
-                    <span class="search-icon">🔍</span>
-                </div>
+                <form class="search-bar" th:action="@{/search}" method="get">
+                    <input type="text" name="q" id="searchQuery" placeholder="검색" autocomplete="off">
+                    <button type="submit" class="search-icon" aria-label="검색">🔍</button>
+                </form>
 
                 <div class="notification-container">
                     <div class="notification-icon" onclick="toggleNotification()">
@@ -359,7 +365,8 @@
                     <div class="notification-dropdown" id="notificationDropdown">
                         <div class="notification-header">
                             알림
-                            <span style="font-size: 0.8em; color: #007bff; cursor: pointer;">모두 읽음</span>
+                            <button type="button" onclick="markAllAsRead()"
+                                style="font-size: 0.8em; color: #007bff; cursor: pointer; background: none; border: none; padding: 0;">모두 읽음</button>
                         </div>
 
                         <div class="notification-list">
@@ -415,6 +422,20 @@
             if (submenu && submenu.classList.contains('submenu')) {
                 submenu.classList.toggle('active');
             }
+        }
+
+        function markAllAsRead() {
+            fetch('/api/notifications/read-all', {
+                method: 'POST'
+            }).then(response => {
+                if (response.ok) {
+                    window.location.reload();
+                } else {
+                    console.error('Failed to mark all notifications as read');
+                }
+            }).catch(error => {
+                console.error('Error:', error);
+            });
         }
 
         function markAsReadAndRedirect(notificationId, url) {

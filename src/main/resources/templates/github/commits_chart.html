@@ -22,10 +22,26 @@
             width: 100% !important;
             height: 400px !important;
         }
+        .snapshot-note {
+            display: inline-flex; align-items: center; gap: 6px;
+            font-size: 12.5px; color: #6b7280;
+            background: #f8fafc; border: 1px solid #e5e7eb;
+            border-radius: 9999px; padding: 4px 12px;
+            margin: 0 0 16px 0;
+        }
+        .chart-empty {
+            padding: 80px 20px;
+            color: #6b7280;
+            font-size: 15px;
+        }
     </style>
 
     <div class="stats-container">
         <h2>👥 팀원별 커밋 기여도</h2>
+
+        <div th:if="${usingSnapshot}" class="snapshot-note">
+            ℹ️ GitHub API 호출이 제한되어 데모용 샘플 데이터를 표시합니다.
+        </div>
 
         <form method="get" th:action="@{/github/commits/chart}" style="margin-bottom: 20px;">
             <label>시작일:</label>
@@ -37,6 +53,9 @@
 
         <div class="chart-wrapper">
             <canvas id="commitChart"></canvas>
+            <div id="chartEmpty" class="chart-empty" style="display: none;">
+                선택한 기간에 커밋 기록이 없습니다. 기간을 넓혀 다시 조회해 보세요.
+            </div>
         </div>
     </div>
 
@@ -49,6 +68,10 @@
             const labels = Object.keys(commitData);
             const values = Object.values(commitData);
 
+            if (labels.length === 0) {
+                document.getElementById('commitChart').style.display = 'none';
+                document.getElementById('chartEmpty').style.display = 'block';
+            } else {
             const ctx = document.getElementById('commitChart').getContext('2d');
 
             new Chart(ctx, {
@@ -93,8 +116,10 @@
                 },
                 plugins: [ChartDataLabels]
             });
+            }
         } else {
-            console.warn("커밋 데이터가 없습니다.");
+            document.getElementById('commitChart').style.display = 'none';
+            document.getElementById('chartEmpty').style.display = 'block';
         }
         /*]]>*/
     </script>

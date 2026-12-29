@@ -140,9 +140,11 @@
             taskElement.className = "task-item";
 
             // D-day 표시 스타일링
-            const dDayText = task.daysRemaining >= 0
+            const dDayText = task.daysRemaining > 0
               ? `D-${task.daysRemaining}`
-              : `D+${Math.abs(task.daysRemaining)}`;
+              : task.daysRemaining === 0
+                ? 'D-DAY'
+                : `D+${Math.abs(task.daysRemaining)} (마감 지남)`;
 
             const dDayColor = task.daysRemaining < 0
               ? '#c0392b'
@@ -152,7 +154,7 @@
 
             taskElement.innerHTML = `
               <strong>${task.name}</strong><br>
-              <span style="color: ${dDayColor}; font-weight: bold; font-size: 16px;">${dDayText}일 남음</span> | 
+              <span style="color: ${dDayColor}; font-weight: bold; font-size: 16px;">${dDayText}</span> | 
               진행률: ${task.progress}% | 
               기간: ${task.startDate} ~ ${task.endDate}
             `;

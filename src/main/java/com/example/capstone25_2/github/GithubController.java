@@ -64,10 +64,11 @@ public class GithubController {
             @RequestParam(required = false, defaultValue = "1") Integer page,
             Model model
     ) {
-        List<GithubCommitDTO> commits = githubService.getCommits(
+        GithubService.CommitFetchResult result = githubService.getCommitsResult(
                 owner, repo, branch, since, until, perPage, page
         );
-        model.addAttribute("commits", commits);
+        model.addAttribute("commits", result.commits());
+        model.addAttribute("usingSnapshot", result.fromSnapshot());
         model.addAttribute("owner", owner);
         model.addAttribute("repo", repo);
         model.addAttribute("branch", branch);
@@ -102,11 +103,7 @@ public class GithubController {
         final ZoneId KST = ZoneId.of("Asia/Seoul");
         final java.time.ZoneOffset UTC = java.time.ZoneOffset.UTC;
 
-        if ((since == null || since.isBlank()) && (until == null || until.isBlank())) {
-            String today = LocalDate.now(KST).toString();
-            since = today;
-            until = today;
-        }
+        boolean rangeSpecified = !(since == null || since.isBlank()) || !(until == null || until.isBlank());
 
         java.time.OffsetDateTime sinceUtc = null;
         java.time.OffsetDateTime untilUtcExclusive = null;
@@ -114,44 +111,74 @@ public class GithubController {
         String displaySince = since;
         String displayUntil = until;
 
-        try {
-            if (since != null && !since.isBlank()) {
-                var startKst = java.time.LocalDate.parse(since).atStartOfDay(KST);
-                sinceUtc = startKst.withZoneSameInstant(UTC).toOffsetDateTime();
+        List<GithubCommitDTO> commits;
+        boolean usingSnapshot;
+
+        if (!rangeSpecified) {
+            // 기본값: 최근 커밋 전체(최대 100건)를 가져와 실제 데이터가 있는 기간을 자동으로 보여 준다.
+            GithubService.CommitFetchResult result = githubService.getCommitsResult(
+                    null, null, null, null, null, 100, 1
+            );
+            commits = result.commits();
+            usingSnapshot = result.fromSnapshot();
+
+            List<java.time.LocalDate> dates = commits.stream()
+                    .filter(c -> c.getDate() != null)
+                    .map(c -> c.getDate().atZoneSameInstant(KST).toLocalDate())
+                    .sorted()
+                    .toList();
+            if (!dates.isEmpty()) {
+                displaySince = dates.get(0).toString();
+                displayUntil = dates.get(dates.size() - 1).toString();
+            } else {
+                String today = LocalDate.now(KST).toString();
+                displaySince = today;
+                displayUntil = today;
             }
-            if (until != null && !until.isBlank()) {
-                var endKstExclusive = java.time.LocalDate.parse(until)
-                        .plusDays(1)
-                        .atStartOfDay(KST);
-                untilUtcExclusive = endKstExclusive.withZoneSameInstant(UTC).toOffsetDateTime();
+        } else {
+            try {
+                if (since != null && !since.isBlank()) {
+                    var startKst = java.time.LocalDate.parse(since).atStartOfDay(KST);
+                    sinceUtc = startKst.withZoneSameInstant(UTC).toOffsetDateTime();
+                }
+                if (until != null && !until.isBlank()) {
+                    var endKstExclusive = java.time.LocalDate.parse(until)
+                            .plusDays(1)
+                            .atStartOfDay(KST);
+                    untilUtcExclusive = endKstExclusive.withZoneSameInstant(UTC).toOffsetDateTime();
+                }
+
+                if (sinceUtc != null && untilUtcExclusive != null && sinceUtc.isAfter(untilUtcExclusive)) {
+                    var tmp = sinceUtc;
+                    sinceUtc = untilUtcExclusive.minusDays(1);
+                    untilUtcExclusive = tmp.plusDays(1);
+                }
+
+            } catch (Exception e) {
+                System.out.println("날짜 파싱 오류: " + e.getMessage());
             }
 
-            if (sinceUtc != null && untilUtcExclusive != null && sinceUtc.isAfter(untilUtcExclusive)) {
-                var tmp = sinceUtc;
-                sinceUtc = untilUtcExclusive.minusDays(1);
-                untilUtcExclusive = tmp.plusDays(1);
-            }
-
-        } catch (Exception e) {
-            System.out.println("날짜 파싱 오류: " + e.getMessage());
+            GithubService.CommitFetchResult result = githubService.getCommitsResult(
+                    null, null, null,
+                    sinceUtc, untilUtcExclusive,
+                    100, 1
+            );
+            commits = result.commits();
+            usingSnapshot = result.fromSnapshot();
         }
-
-        List<GithubCommitDTO> commits = githubService.getCommits(
-                null, null, null,
-                sinceUtc, untilUtcExclusive,
-                100, 1
-        );
 
         Map<String, Long> countMap = commits.stream()
                 .filter(c -> c.getAuthorName() != null)
                 .collect(Collectors.groupingBy(
                         GithubCommitDTO::getAuthorName,
+                        java.util.TreeMap::new,
                         Collectors.counting()
                 ));
 
         model.addAttribute("commitData", countMap);
         model.addAttribute("since", displaySince);
         model.addAttribute("until", displayUntil);
+        model.addAttribute("usingSnapshot", usingSnapshot);
 
         return "github/commits_chart";
     }
@@ -163,10 +190,11 @@ public class GithubController {
     ) {
         String searchKeyword = (keyword != null) ? keyword : "Spring Boot Project";
 
-        List<GithubRepoDTO> repos = githubService.searchOpenSourceProjects(searchKeyword);
+        GithubService.RepoSearchResult result = githubService.searchOpenSourceProjectsWithResult(searchKeyword);
 
-        model.addAttribute("repos", repos);
+        model.addAttribute("repos", result.repos());
         model.addAttribute("keyword", searchKeyword);
+        model.addAttribute("usingSnapshot", result.fromSnapshot());
 
         return "github/recommend";
     }
